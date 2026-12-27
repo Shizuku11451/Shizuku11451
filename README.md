@@ -1,7 +1,4 @@
 <h2 align="center">Hi There 👋</h2>
-
-<p align="center"><img src="assets/shizuku.svg" width="240" alt="永雏塔菲吃橘子" /></p>
-
 大二在读学生，没事喜欢倒腾一些工具之类的。初学者，如果有什么不对的欢迎指正，欢迎来跟我交流～
 
 <p align="center">
