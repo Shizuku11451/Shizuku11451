@@ -1,6 +1,6 @@
 <h2 align="center">Hi There 👋</h2>
-大二在读学生，没事喜欢倒腾一些工具之类的。AI爱好者，喜欢用AI写一些大份（
-初学者，如果有什么不对的欢迎指正，欢迎来跟我交流～
+大二在读学生，没事喜欢倒腾一些工具之类的。AI爱好者，喜欢用AI写一些大份（<br>
+初学者，如果有什么不对的欢迎指正，欢迎来跟我交流～<br>
 
 <p align="center">
 	<a href="mailto:shizuku11451@gmail.com"><img alt="Gmail" src="https://img.shields.io/badge/Gmail-EA4335?logo=gmail&logoColor=fff&style=flat-square" /></a>
